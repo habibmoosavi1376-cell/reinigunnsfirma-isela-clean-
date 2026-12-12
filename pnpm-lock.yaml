@@ -343,8 +343,8 @@ importers:
         specifier: workspace:*
         version: link:../shared
       nodemailer:
-        specifier: 10.1.7
-        version: 10.1.7
+        specifier: 10.6.5
+        version: 10.6.5
 
   packages/operations:
     dependencies:
@@ -1800,8 +1800,8 @@ packages:
       sass:
         optional: true
 
-  nodemailer@10.1.7:
-    resolution: {integrity: sha512-OQa6FDln5fLttmqSbjDiRYvFDOFNrBqfiOwHPlEbURil3b+vPB1v8xpi+Sp46drzNDlsTnNsS502vthmz56r4w==}
+  nodemailer@10.6.5:
+    resolution: {integrity: sha512-1ddDjFAIlMzUZv8U3Sfi8ajJetrJP1GBTDM2b6V6Kz9ootDcuuh/2hH5k59s3W27r6/egwAEU3i8ob9doNiE/g==}
     engines: {node: '>=20.0.0'}
 
   obug@3.0.0:
@@ -3096,7 +3096,7 @@ snapshots:
       - '@babel/core'
       - babel-plugin-macros
 
-  nodemailer@10.1.7: {}
+  nodemailer@10.6.5: {}
 
   obug@3.0.0: {}
 
